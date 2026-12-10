@@ -1,0 +1,8 @@
+{
+  "_comment": "Source of truth for what is live. scope: all | pro | beta | internal. Replace with your flag service.",
+  "BILL-1421": { "scope": "pro", "terms": [] },
+  "BILL-1433": { "scope": "all", "mustNotice": true },
+  "PR #882": { "scope": "all" },
+  "BILL-1440": { "scope": "internal", "terms": ["ledger", "queue"] },
+  "BILL-1398": { "scope": "beta", "terms": ["hindi"] }
+}

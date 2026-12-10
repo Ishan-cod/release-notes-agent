@@ -1,0 +1,34 @@
+{
+  "name": "release-notes-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "eve dev",
+    "build": "eve build",
+    "start": "eve start",
+    "info": "eve info",
+    "eval": "eve eval",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^4.0.94",
+    "@ai-sdk/openai-compatible": "^3.0.103",
+    "@vercel/connect": "^2.10.0",
+    "ai": "^7.1.4",
+    "eve": "1.10.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "just-bash": "^3.6.4",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
